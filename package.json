@@ -1,5 +1,5 @@
 {
-  "name": "react-pivottable",
+  "name": "@denzing/react-pivottable",
   "version": "0.11.0",
   "description": "A React-based pivot table",
   "main": "PivotTableUI.js",
